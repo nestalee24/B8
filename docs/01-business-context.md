@@ -1,6 +1,6 @@
 # B8 — Business Context
 
-Condensed from the Skyscraper Plan (issued 25 Nov 2026). Read this before writing any copy, code or automation.
+Condensed from the Skyscraper Plan (issued 25 Nov 2026). Plan re-dated: Day 1 is Mon 7 Dec 2026. Read this before writing any copy, code or automation.
 
 ## One line
 B8 finds the single bottleneck choking an enterprise team's operations or sales, kills it with AI automation, and proves it with a number agreed before work starts.
@@ -44,20 +44,20 @@ Buyers: Head of Ops, RevOps / Sales Ops lead, CX director, Finance Ops manager. 
 | Field & logistics | Dispatch, POD, payment matching | Fleet/distribution at scale | Workflow automation + WhatsApp + M-Pesa reconciliation |
 
 ## Kits (build order)
-1. Lead Response Agent — Weeks 2–4
-2. Ops Reporting Autopilot — Weeks 5–7
-3. Document-to-System — Weeks 8–10
-4. WhatsApp Concierge with M-Pesa (Daraja) — Weeks 9–12
+1. Lead Response Agent — Weeks 1–3 (7–27 Dec)
+2. Ops Reporting Autopilot — Weeks 5–7 (4–24 Jan)
+3. Document-to-System — Weeks 8–10 (25 Jan–14 Feb)
+4. WhatsApp Concierge with M-Pesa (Daraja) — Weeks 9–12 (1–28 Feb)
 
 Every kit ships: n8n template + Claude prompts · eval set of 20–50 real examples · one-page spec + ROI calculator · runbook · 90-second demo video.
 
 ## Targets (base case)
 | Month | Dates | Revenue | Take-home |
 |---|---|---|---|
-| 1 | 30 Nov – 27 Dec | $1,000 | $520 |
-| 2 | 28 Dec – 24 Jan | $5,500 | $3,580 |
-| 3 | 25 Jan – 21 Feb | $13,000 | $8,680 |
-| 4 | 22 Feb – 21 Mar | $15,000 | $10,040 |
+| 1 | 7 Dec – 3 Jan | $1,000 | $520 |
+| 2 | 4 Jan – 31 Jan | $5,500 | $3,580 |
+| 3 | 1 Feb – 28 Feb | $13,000 | $8,680 |
+| 4 | 1 Mar – 28 Mar | $15,000 | $10,040 |
 
 Funnel assumptions (calibrate by Week 4): ~3,100 touches → 3% reply → 92 conversations → 40% book → 37 calls → 30% buy → 11 audits → ~45% → 5 Sprints → ~⅔ → 2 retainers.
 

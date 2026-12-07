@@ -2,7 +2,7 @@
 
 AI automation agency. We find the single bottleneck choking an enterprise team's operations or sales, kill it with AI automation in ~3 weeks, and prove it with a number agreed before work starts. Founder-led, Nairobi-based, selling to regional offices of multinationals, large African enterprises, and US/UK/EU departments.
 
-**Plan window:** 30 Nov 2026 → 21 Mar 2027. Target $15k billed in Month 4.
+**Plan window:** Day 1 Mon 7 Dec 2026 → Day 112 Sun 28 Mar 2027. Target $15k billed in Month 4.
 
 ## Read first
 | File | When |
