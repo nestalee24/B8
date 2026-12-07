@@ -39,6 +39,46 @@ Build in the UI, test with a dummy contact, then record the final version here (
 1. Upsert contact, tag `src:cold-email`, stage *Replied*
 2. Task for you within business hours: "Reply and propose a call"
 
+## WF-07 · Meta Lead Ad submitted
+**Trigger:** Facebook Lead Form submitted (GHL Facebook integration)
+1. Upsert contact; tags `src:meta-ads`; `b8_consent_basis` = Opt-in (form must carry the consent line)
+2. Immediately: email with Scorecard result/link + booking link; push notification to you
+3. Conversion API event `Lead`
+4. Then hand over to WF-01 nurture (exit on booking, reply, `dnc`)
+
+## WF-08 · Inbound DM / web chat
+**Trigger:** Customer replied (channel: Facebook, Instagram, Live Chat)
+1. Tag `src:meta-dm` (FB/IG) if no `src:*` tag yet
+2. Conversation AI in **Suggestive mode** drafts a reply (GATE rules, `automations/prompts/gate.md`); you approve in the app
+3. Booking link sent → WF-02 takes over on booking
+
+## WF-09 · Missed call on the US number *(after A2P registration)*
+**Trigger:** Call status = missed / voicemail
+1. Tag `src:inbound-call` if new; task "Call back within 1 hour (working hours)"
+2. After A2P only: SMS "Sorry I missed you — book a time here: {link}. Reply STOP to opt out."
+
+## WF-10 · Proposal follow-up
+**Trigger:** Document/contract sent
+1. Viewed → push notification to you
+2. Not signed after 2 days → task "Call about the proposal"; 3 days → follow-up email (draft, you approve); 7 days → final email
+3. Signed → WF-11
+
+## WF-11 · Signed → deposit paid
+**Trigger:** Document signed
+1. Send 50% deposit invoice (if not collected on signing)
+2. Invoice paid → opportunity *Audit won* (or *Sprint in progress*), Conversion API `Purchase` with value → WF-05 kickoff
+3. Unpaid after 3 days → reminder; 7 days → task for you
+
+## WF-12 · Readout done → proof + next step
+**Trigger:** Delivery opportunity → *Readout done*
+1. Task: send Sprint proposal within 48 h (CLOSER draft)
+2. Founding clients: drafted request for baseline/result metrics, testimonial, case-study permission, one peer intro — you approve and send
+
+## WF-13 · Lost / not now nurture
+**Trigger:** Opportunity → *Lost / not now* (reason ≠ No pain)
+1. Monthly email with one Bottleneck Autopsy or demo (opt-out on every email)
+2. Day 90: task "Re-open: has {process} changed?"
+
 ## Global rules
 - Every marketing email: opt-out link, physical address, honour `dnc` everywhere.
 - No workflow sends cold messages to contacts who didn't opt in.

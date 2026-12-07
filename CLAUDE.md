@@ -14,6 +14,9 @@ AI automation agency. We find the single bottleneck choking an enterprise team's
 | `docs/04-architecture.md` | Before wiring systems together |
 | `docs/05-website-brief.md` | Building `website/` |
 | `docs/06-agent-squad.md` | Building anything in `automations/` |
+| `docs/07-social-and-ads.md` | Social accounts, Meta ads, pixel + consent |
+| `docs/08-us-entity.md` | Wyoming LLC, EIN, bank, Stripe, compliance dates |
+| `docs/09-funnel-and-closing.md` | Lead funnel, closing stages, GHL feature plan |
 | `docs/decisions.md` | Log every non-trivial decision here |
 
 ## Repo map

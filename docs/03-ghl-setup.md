@@ -30,7 +30,7 @@ Opportunity value = expected fee. Lost reasons: No budget · No pain · Timing �
 See `data/ghl/custom-fields.json` — segment, function, bottleneck hypothesis, scorecard score, top bottleneck, hours lost/month, loaded hourly cost, success metric, founding client flag, source channel, dossier URL, consent basis.
 
 ## Tags
-`src:*` (warm, linkedin, cold-email, scorecard, referral, partner, content) · `seg:*` (regional-office, african-enterprise, global) · `fn:*` (sales, support, finance, hr, reporting, logistics) · `founding-offer-sent`, `founding-client` · `dnc` (do not contact — honour everywhere).
+`src:*` (warm, linkedin, cold-email, scorecard, referral, partner, content, whatsapp, meta-ads, meta-dm, inbound-call, youtube) · `seg:*` (regional-office, african-enterprise, global, mid-sized) · `fn:*` (sales, support, finance, hr, reporting, logistics) · `founding-offer-sent`, `founding-client` · `dnc` (do not contact — honour everywhere).
 
 ## Calendars
 | Name | Length | Buffer | Notes |
