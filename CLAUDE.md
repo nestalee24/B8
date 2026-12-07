@@ -1,6 +1,6 @@
 # B8 — Building Infinity
 
-AI automation agency. We find the single bottleneck choking an enterprise team's operations or sales, kill it with AI automation in ~3 weeks, and prove it with a number agreed before work starts. Founder-led, Nairobi-based, selling to regional offices of multinationals, large African enterprises, and US/UK/EU departments.
+AI automation agency. We find the single bottleneck choking an enterprise team's operations or sales, kill it with AI automation in ~3 weeks, and prove it with a number agreed before work starts. Founder-led. **US is the primary market**; the team works from Nairobi on US Eastern hours. Sells two things: (1) bottleneck automation (Audit → Sprint → Run) to US companies' ops and sales teams, with regional offices and African enterprises as the warm-network segment; (2) the productised **B8 AI Receptionist** for US phone-heavy small businesses.
 
 **Plan window:** Day 1 Mon 7 Dec 2026 → Day 112 Sun 28 Mar 2027. Target $15k billed in Month 4.
 
@@ -16,7 +16,8 @@ AI automation agency. We find the single bottleneck choking an enterprise team's
 | `docs/06-agent-squad.md` | Building anything in `automations/` |
 | `docs/07-social-and-ads.md` | Social accounts, Meta ads, pixel + consent |
 | `docs/08-us-entity.md` | Wyoming LLC, EIN, bank, Stripe, compliance dates |
-| `docs/09-funnel-and-closing.md` | Lead funnel, closing stages, GHL feature plan |
+| `docs/09-funnel-and-closing.md` | Lead funnel, closing stages, GHL feature plan, cold calling |
+| `docs/10-ai-receptionist.md` | AI Receptionist package: offer, demo line, delivery |
 | `docs/decisions.md` | Log every non-trivial decision here |
 
 ## Repo map
@@ -45,7 +46,8 @@ GHL from Claude Code: the `highlevel` MCP server in `.mcp.json` (OAuth — run `
 6. **Secrets** only in env files / n8n credentials. **Personal data** only in `data/private/`, GHL or Supabase. This repo is **public** until the founder says otherwise — assume anything committed is world-readable.
 7. **Production standards** for client builds: staging + prod, retries + idempotency + rate limits, correlation-ID logs, human fallback + off switch, least privilege, eval set must pass before go-live.
 8. **Compliance:** Kenya Data Protection Act, GDPR/PECR, CAN-SPAM. Opt-out on every marketing email; honour `dnc` tag everywhere.
-9. Currency USD; timezone Africa/Nairobi (EAT, UTC+3); UK spelling in site copy.
+9. Currency USD; business timezone **America/New_York (ET)** for calendars, schedules, ads and reporting; **US spelling** in all external copy.
+10. **Honest location:** B8 is US-facing, not US-located. Never claim a US office, staff or address we don't have; no proxies/VPNs to fake account location (see `docs/07-social-and-ads.md`).
 
 ## Commands
 - `npm run ghl:check` — verify token, save pipeline/calendar IDs to `data/ghl/ids.local.json`

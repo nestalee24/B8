@@ -23,13 +23,15 @@ For operations and revenue leaders at large enterprises who are losing time and 
 - **Metric guarantee:** target written before the Sprint. Missed → work free up to 30 days. Still missed → refund 50% of Sprint fee.
 - Reusable assets are **B8 Kits**. Internal dashboard is **B8 HQ**.
 
-## Founding Client Programme
+**Productised package: B8 AI Receptionist.** A separate line for US small businesses: an AI voice agent answers every call, qualifies, books into the calendar and texts back missed calls. Proposed price: setup $750 + $397/mo (to be validated). Details in `docs/10-ai-receptionist.md`.
+
+## Founding Client Program
 First two clients: Audit $500, first Sprint $2,500. In return: baseline + result metrics, a testimonial, permission to publish a named or anonymised case study, one peer introduction.
 
-## Who we sell to
-1. Regional offices of multinationals and large firms in Nairobi / East Africa (entry: Audit)
-2. Large African enterprises with international exposure — banks, telcos, insurers, logistics, distributors (Audit → Sprint)
-3. US / UK / EU enterprise departments via outbound (Audit as low-risk first step)
+## Who we sell to (updated 7 Dec 2026: US is the primary market)
+1. **US company departments**: ops, RevOps, CX, finance ops in mid-sized to large companies. Outbound (cold email + cold calls + LinkedIn). Entry: Audit.
+2. **US phone-heavy small businesses** (home services, dental/med spa, law, real estate, property management). Entry: **B8 AI Receptionist** (`docs/10-ai-receptionist.md`). Fast cash, and each one pays for GHL.
+3. **Warm network**: regional offices of multinationals in Nairobi / East Africa and large African enterprises. Founding offer, referrals.
 
 Buyers: Head of Ops, RevOps / Sales Ops lead, CX director, Finance Ops manager. Sponsor: COO / VP. Blockers: IT security, procurement, legal → the Enterprise Readiness Pack.
 
@@ -47,7 +49,8 @@ Buyers: Head of Ops, RevOps / Sales Ops lead, CX director, Finance Ops manager. 
 1. Lead Response Agent — Weeks 1–3 (7–27 Dec)
 2. Ops Reporting Autopilot — Weeks 5–7 (4–24 Jan)
 3. Document-to-System — Weeks 8–10 (25 Jan–14 Feb)
-4. WhatsApp Concierge with M-Pesa (Daraja) — Weeks 9–12 (1–28 Feb)
+4. WhatsApp Concierge with M-Pesa (Daraja) — Weeks 9–12 (1–28 Feb). Lower priority now that the US is the main market; keep for the warm African segment.
+5. **AI Receptionist** (GHL Voice AI). Demo line live in Week 2; first client sub-account as soon as one signs.
 
 Every kit ships: n8n template + Claude prompts · eval set of 20–50 real examples · one-page spec + ROI calculator · runbook · 90-second demo video.
 

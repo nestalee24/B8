@@ -1,6 +1,8 @@
 # US Entity Runbook: Wyoming LLC
 
-**Trigger:** the first client signs. Until then, B8 runs on the current setup (decision #1).
+**Status (7 Dec): deferred.** Revisit after the first client signs. Until then, B8 runs on the current setup (decision #1).
+
+**Can be done before the LLC, as an individual:** a US virtual mailbox (USPS Form 1583, online notary). It gives a real US postal address for the CAN-SPAM footer of cold emails. Show it as a mailing address, never as an office.
 
 **Not legal or tax advice.** Rules and fees change. Confirm each step with a US formation provider and an accountant who knows **both** US non-resident filings and KRA before you file. Items marked *verify* are the ones most likely to have changed.
 

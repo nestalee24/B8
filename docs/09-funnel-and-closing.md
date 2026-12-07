@@ -14,10 +14,12 @@
 
 | Channel | Role | Target (from plan) | Owner |
 |---|---|---|---|
+| **Cold calls (US #1)** | Enterprise ops leads after a cold email; SMB receptionist prospects | 40–60 dials/day, Mon–Thu | You, by hand, GHL dialer (§6) |
+| **Receptionist demo line (US #2)** | Prospects hear the product live | — | GHL Voice AI (`docs/10-ai-receptionist.md`) |
 | Warm network + founding offer | First 2 clients | 30 messages Week 1 | You |
 | LinkedIn | Main enterprise channel | 5 posts + 15 connection requests/day | You, by hand (no automation tools) |
 | Cold email | Volume to named accounts | 100 → 250/wk | SCOUT → DOSSIER → SCRIBE → you approve → cold-email tool |
-| Meta / IG | Retargeting + Scorecard test | Gated (`docs/07-social-and-ads.md` §5) | GHL + Ads Manager |
+| Meta / IG | Retargeting + Scorecard test; **AI Receptionist ads to local US business owners** (good fit) | Gated (`docs/07-social-and-ads.md` §5) | GHL + Ads Manager |
 | YouTube + shorts | Proof (demos, Bottleneck Autopsies) | 1 long + 3 shorts/wk | VOICE drafts, you post |
 | Referral partners | From Week 5 | — | You |
 
@@ -77,3 +79,25 @@ Pipelines are unchanged (`data/ghl/pipelines.json`).
 - Proposal → won %
 - Cost per booked call (paid channels only)
 - Days from first touch to deposit paid
+
+## 6. Cold calling (US #1)
+
+**Who:** (a) enterprise contacts 1–2 days after cold-email touch 1 ("I sent you a note about {process}"); (b) small businesses for the AI Receptionist, after a missed-call audit. Script: `copy/cold-call-script.md`.
+
+**When:** 09:00–11:30 and 16:00–17:00 in the **prospect's** local time, Mon–Thu. That's 17:00–19:30 Nairobi for ET prospects, 20:00–22:30 for PT. (The legal window is 8 am–9 pm; staying in business hours is tighter on purpose.)
+
+**How (GHL):** click-to-call or the Power Dialer (if on your plan) from a smart list. Recording on, with the notice said at the start. Disposition logged on every call → WF-14.
+
+**Rules (not legal advice; verify before volume):**
+- **Business lines first.** Calls to businesses are largely outside the National Do Not Call rules, but a mobile number belonging to a person isn't safe. Scrub any mobile/personal number against the **National DNC Registry** (needs a registry account), or skip it.
+- **No autodialer, prerecorded or AI voice** calls to mobiles without prior express consent (TCPA; the FCC treats AI voices as artificial). You dial, you talk.
+- **Internal DNC:** anyone who says stop → `dnc` tag at once, never called or emailed again.
+- **Some states** have their own telemarketing rules (e.g. Florida, Oklahoma, Maryland). Check before calling consumers there; B2B is usually exempt, but confirm.
+- **Recording:** say it every time (all-party-consent states).
+- **Caller ID health:** register US #1 with the Free Caller Registry (major US carriers' analytics). Set CNAM to "B8" where GHL allows. Complete GHL's Trust Center / SHAKEN business profile when the LLC exists. Stay ≤ ~80 dials/day per number. If answer rates drop sharply, check for a "Spam Likely" label.
+
+**Targets to calibrate by Week 4:** connect rate, connect → meeting %, meetings/week from calls.
+
+## 7. Receptionist funnel (short version)
+
+List (one niche, 3–5 metros) → missed-call audit from US #1 → cold call / email with their own result → "call our demo line" (US #2) → 15-min demo → GHL invoice (setup) + subscription → live in ≤ 5 working days. Pipeline *B8 Receptionist*; full detail in `docs/10-ai-receptionist.md`.

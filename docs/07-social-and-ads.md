@@ -9,10 +9,28 @@ Menu names in Meta and GHL move often. If a path below doesn't match, search the
 ## 0. Before you start (blocked on the domain)
 
 - [ ] **Domain bought.** Main domain = site + GHL email subdomain (e.g. `mail.<domain>`). The 2 cold-outreach domains stay separate (`docs/03-ghl-setup.md`).
-- [ ] **One handle, reserved everywhere the same day.** Match the domain. Keep it ≤ 15 characters (X's limit). Log it in `docs/decisions.md` #11.
+- [ ] **One handle, reserved everywhere the same day.** Match the domain. Keep it ≤ 15 characters (X's limit). Shortlist in `docs/decisions.md` #11. Recommended: **hireb8.com / @hireb8**.
 - [ ] **Mailboxes on the main domain:** `hello@` (brand logins + public contact) and your own name. Brand accounts log in with `hello@`. Personal profiles stay on your personal login.
 - [ ] **Password manager + authenticator app** (not SMS) on every account. Store recovery codes in the password manager.
 - [ ] **US phone number** bought (section 4). Use it as the business phone on every profile.
+
+## 0b. US-facing without faking location (no proxies)
+
+**Decision: don't use a proxy or VPN to make accounts look US-located.** Meta and LinkedIn tie each account to its login history. Profiles created or run through a proxy whose location doesn't match the owner's ID and card are a top trigger for restrictions and bans, and the ban takes the ad account and Page with it. It also breaks their terms on accurate information, and the honesty rule (CLAUDE.md #10).
+
+You don't need it. Everything that makes B8 *work* for the US market is a setting:
+
+| Thing | Setting |
+|---|---|
+| Who sees ads | Ad targeting = US (audience location, not advertiser location) |
+| Reporting day + schedules | Ad account time zone America/New_York; GHL location America/New_York; post scheduling in ET |
+| Phone | US numbers (#1 main, #2 receptionist demo) |
+| Language | US spelling, US date format, USD |
+| Profile location | LinkedIn/Meta profiles: your real location; headline/about say "Working with US teams on ET hours" |
+| Company address | None shown until the LLC + US virtual mailbox exist; then the mailbox address on site, emails, Company Page |
+| Lead-gen tools (cold email, data tools) | Already location-agnostic; set sending windows to the recipient's time zone |
+
+Log in from your normal connection, always the same devices, with 2FA. That consistency is what keeps accounts healthy.
 
 ## 1. Accounts, in order
 
@@ -31,7 +49,7 @@ Menu names in Meta and GHL move often. If a path below doesn't match, search the
 ## 2. Meta setup inside the portfolio
 
 1. **Business settings → Accounts:** add the Page, connect Instagram.
-2. **Ad account → Create:** name `B8 – Main`, currency **USD**. Pick the time zone deliberately: it can't be edited and fixes your reporting day. Use **America/New_York** if the US is the main market (decision #12); otherwise Africa/Nairobi. Pay with your own card for now and switch to the LLC card later (`docs/08-us-entity.md`).
+2. **Ad account → Create:** name `B8 – Main`, currency **USD**. Pick the time zone deliberately: it can't be edited and fixes your reporting day. Use **America/New_York** (decided 7 Dec: US is the main market). Pay with your own card for now and switch to the LLC card later (`docs/08-us-entity.md`).
 3. **Events Manager → Connect data → Web:** create dataset `B8 site`. Pixel ID → `NEXT_PUBLIC_META_PIXEL_ID`. Generate a Conversions API token → `META_CONVERSIONS_API_TOKEN` (`.env` only, never committed).
 4. **Brand safety → Domains:** add the main domain and verify it with a DNS TXT record.
 5. **Business verification:** wait for the LLC. The legal name, address, phone and website must match the registration documents. Unverified portfolios can still run ads, with lower limits.

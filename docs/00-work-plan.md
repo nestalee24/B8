@@ -43,7 +43,9 @@ GHL is the **CRM and client-facing plumbing**. It does not replace the agent squ
 **Plan choice:** trial on **Starter ($97/mo)**. Unlimited ($297) only matters once you resell GHL to clients.
 **Claude Code:** HighLevel's official MCP server (`services.leadconnectorhq.com/mcp/anthropic/v2`, OAuth) is wired in `.mcp.json`. Site and n8n use a Private Integration Token kept in env.
 
-**Trial dates:** starts today (Mon 7 Dec) · **decide Fri 18 Dec** · last free day Sun 20 Dec · billing Mon 21 Dec. Set the 18 Dec reminder now.
+**Trial dates:** starts today (Mon 7 Dec) · **decide Fri 18 Dec** · last free day Sun 20 Dec · billing Mon 21 Dec. Set the 18 Dec reminder now. Test rule in section 5: GHL must pay for itself.
+
+**Working hours (from 7 Dec):** US is the main market. Client-facing work runs on **US Eastern time**: calls 09:30–16:30 ET = 17:30–00:30 Nairobi; cold calls 09:00–11:30 prospect-local. Nairobi mornings are deep work, building and content. Dates below are unchanged; times in the GHL, agent and ad docs are now ET.
 
 ---
 
@@ -81,17 +83,21 @@ Every day: discovery calls as they book; founding Audit proposal out within 24h 
 
 ---
 
-## 5. Keep or cancel GHL on Fri 18 Dec
+## 5. Keep or cancel GHL on Fri 18 Dec: it must pay for itself
 
-The plan's tool budget was $183/mo. Adding Starter at $97, while dropping Cal.com, the hosting line ($20) and the buffer ($15), lands around **$245/mo**.
+**Founder's rule (7 Dec):** if GHL isn't helping us get clients or close them within the 14-day trial, cancel.
 
-Keep GHL only if **all** are true:
-1. At least 3 real discovery calls were booked through a GHL calendar.
-2. The pipeline is where you actually look each morning.
-3. It saved the B8 HQ build (~15–20 hours) you'd otherwise have spent.
-4. You accept ~$45/mo over budget until the first audit is paid.
+**Monthly cost to beat:** Starter $97 + 2 US numbers + call minutes + Voice AI / Conversation AI usage. Read the real total in GHL → Billing on Thu 17 Dec, then write it here: $____.
 
-Any false → cancel and run the fallback (Cal.com + Supabase tracker + n8n). The site and agents reach GHL through one adapter each, so swapping is cheap.
+**Keep** if, by Fri 18 Dec, either is true:
+- **A. Paid for itself:** a deal that ran through GHL (booked on a GHL calendar, closed with a GHL document or invoice) has been signed, and its first payment ≥ the monthly cost. One AI Receptionist client at $397/mo clears this on its own.
+- **B. Clearly closing:** ≥ 3 real calls booked through GHL **and** ≥ 1 proposal sent from GHL. Then pay **one** month with a hard re-test on **Mon 18 Jan**: revenue through GHL ≥ cost to date, or cancel.
+
+**Cancel** otherwise, before midnight Sun 20 Dec. Fallback: Cal.com + Supabase tracker + n8n. The site and agents reach GHL through one adapter each, so swapping is cheap. Two things don't move easily:
+- the phone numbers (see `docs/03-ghl-setup.md` → Phone numbers)
+- the AI Receptionist product, which would need a new voice stack (Twilio + a voice-agent platform)
+
+Count tracked in the daily log: calls booked via GHL · proposals sent · deals signed · $ collected.
 
 ---
 

@@ -4,13 +4,51 @@
     {
       "key": "sales",
       "name": "B8 Sales",
-      "stages": ["New lead", "Contacted", "Replied", "Call booked", "Call held", "Audit proposed", "Audit won", "Lost / not now"]
+      "stages": [
+        "New lead",
+        "Contacted",
+        "Replied",
+        "Call booked",
+        "Call held",
+        "Audit proposed",
+        "Audit won",
+        "Lost / not now"
+      ]
     },
     {
       "key": "delivery",
       "name": "B8 Delivery",
-      "stages": ["Audit in progress", "Readout done", "Sprint proposed", "Sprint in progress", "Sprint live", "Run active", "Run churned"]
+      "stages": [
+        "Audit in progress",
+        "Readout done",
+        "Sprint proposed",
+        "Sprint in progress",
+        "Sprint live",
+        "Run active",
+        "Run churned"
+      ]
+    },
+    {
+      "key": "receptionist",
+      "name": "B8 Receptionist",
+      "stages": [
+        "New lead",
+        "Audited",
+        "Contacted",
+        "Demo booked",
+        "Demo held",
+        "Proposal sent",
+        "Won",
+        "Live",
+        "Churned"
+      ]
     }
   ],
-  "lostReasons": ["No budget", "No pain", "Timing", "Went elsewhere", "No response"]
+  "lostReasons": [
+    "No budget",
+    "No pain",
+    "Timing",
+    "Went elsewhere",
+    "No response"
+  ]
 }

@@ -2,6 +2,7 @@
 
 **Goal:** turn attention into booked Bottleneck Calls. Ship by Sun 20 Dec 2026.
 **Stack:** Next.js (App Router, TypeScript), Tailwind, Geist / Geist Mono, deployed static-first. Server routes only for Scorecard submit + intake assistant.
+**Spelling + time:** US spelling; show times in ET. **Location wording:** "US-focused, team in Nairobi". No US address until the LLC/mailbox exists.
 **Brand:** `docs/02-brand.md`. Dark (obsidian) by default. One brass accent per screen; signal orange only on result numbers.
 
 ## Pages
@@ -14,9 +15,10 @@
    - Founder strip
 2. **Scorecard** `/scorecard` — 10 questions from `data/templates/scorecard-questions.json`, one per screen, progress bar; result page with score, top bottleneck, 3 quick wins; email capture before result; CTA book call (GHL calendar embed). On submit → `POST /api/scorecard` → CRM adapter.
 3. **Kits** `/kits` and `/kits/[slug]` — Lead Response Agent first (90-sec demo, ROI calculator, what it replaces).
-4. **Offer** `/offer` — Audit / Sprint / Run with prices; Founding Client Programme section (2 places).
+4. **Offer** `/offer` — Audit / Sprint / Run with prices; Founding Client Program section (2 places).
 5. **Book** `/book` — GHL Bottleneck Call calendar embed (iframe URL from env `NEXT_PUBLIC_GHL_BOOKING_URL`).
-6. **Legal** `/privacy`, `/terms` — Kenya DPA + GDPR-aware privacy notice; list subprocessors (GHL, Supabase, Anthropic, host).
+6. **AI Receptionist** `/receptionist`: separate landing page for US small businesses. Pain: missed calls. Big "Call our AI receptionist now" button with demo line #2, pricing, how it works, booking CTA. Brief in `docs/10-ai-receptionist.md`.
+7. **Legal** `/privacy`, `/terms` — US-first (CCPA-aware) + Kenya DPA + GDPR privacy notice; call-recording and AI-voice notice; list subprocessors (GHL, Supabase, Anthropic, host).
 
 ## Intake assistant (GATE v0)
 Floating chat. Claude API via server route. System prompt in `automations/prompts/gate.md`. Asks: role, company, which process is slow, how many hours/week. Hands off to booking link. Never quotes custom prices beyond the published ladder. Stores transcript summary on the contact.

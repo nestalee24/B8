@@ -1,4 +1,4 @@
-# Founding Client Programme
+# Founding Client Program
 
 The first two clients get the Bottleneck Audit at $500 and the first Kill Sprint at $2,500. In return, the client provides baseline and result metrics, a testimonial, permission to publish a named or anonymised case study, and one introduction to a peer. After the second founding client, standard pricing applies.
 

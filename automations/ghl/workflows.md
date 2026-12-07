@@ -79,7 +79,27 @@ Build in the UI, test with a dummy contact, then record the final version here (
 1. Monthly email with one Bottleneck Autopsy or demo (opt-out on every email)
 2. Day 90: task "Re-open: has {process} changed?"
 
+## WF-14 · Cold-call disposition
+**Trigger:** `b8_call_outcome` changed
+- Connected – interested → send booking link email (draft, you approve) + move to *Call booked* once booked
+- Connected – not now → task in 30 days; stage *Lost / not now* reason Timing
+- Voicemail / No answer → retry task in 2 working days, max 3 attempts, alternate morning/afternoon in prospect's time zone
+- Wrong number → clear phone, task to research
+- DNC → tag `dnc`, remove from all workflows and lists, never contact again
+
+## WF-15 · Receptionist demo line call
+**Trigger:** Call ended on US #2 (Voice AI)
+1. Upsert contact, tag `src:demo-line`, `offer:receptionist`; pipeline *B8 Receptionist* → *New lead* (or *Demo booked* if the AI booked)
+2. Call summary + recording link as a note; push notification to you
+3. Not booked → email (draft, you approve) with the booking link next business morning, caller's time zone
+
+## WF-16 · Receptionist won → live
+**Trigger:** *B8 Receptionist* → *Won* (setup invoice paid)
+1. Create sub-account checklist task; intake form email; book 30-min intake call
+2. Start monthly subscription on go-live date; 20-call eval set must pass before forwarding is switched on
+3. Day 30: report (calls answered, bookings, after-hours) + testimonial request (founding clients)
+
 ## Global rules
 - Every marketing email: opt-out link, physical address, honour `dnc` everywhere.
 - No workflow sends cold messages to contacts who didn't opt in.
-- Business hours only for any message to a human (EAT, or the contact's timezone if known).
+- Business hours only for any message to a human (the contact's timezone if known, else ET).

@@ -1,7 +1,7 @@
 ---
 description: Build this week's PULSE scorecard
 ---
-Build the Monday scorecard for the week starting $ARGUMENTS (default: this Monday, EAT).
+Build the Monday scorecard for the week starting $ARGUMENTS (default: this Monday, America/New_York).
 
 Pull: GHL opportunities by stage and value, appointments booked/held/no-show (MCP or API); Supabase `outreach_drafts` sent/replied, `hours_log`, `kpi_weekly` history.
 Compare against targets in docs/01-business-context.md (base-case ramp, funnel, content, hours by phase from docs/00-work-plan.md).
