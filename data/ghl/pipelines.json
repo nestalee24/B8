@@ -1,0 +1,16 @@
+{
+  "_note": "Create these by hand in GHL (Opportunities > Pipelines). Then run `npm run ghl:check` to save their IDs to data/ghl/ids.local.json.",
+  "pipelines": [
+    {
+      "key": "sales",
+      "name": "B8 Sales",
+      "stages": ["New lead", "Contacted", "Replied", "Call booked", "Call held", "Audit proposed", "Audit won", "Lost / not now"]
+    },
+    {
+      "key": "delivery",
+      "name": "B8 Delivery",
+      "stages": ["Audit in progress", "Readout done", "Sprint proposed", "Sprint in progress", "Sprint live", "Run active", "Run churned"]
+    }
+  ],
+  "lostReasons": ["No budget", "No pain", "Timing", "Went elsewhere", "No response"]
+}

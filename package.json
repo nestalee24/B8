@@ -1,0 +1,12 @@
+{
+  "name": "b8",
+  "private": true,
+  "description": "B8 — Building Infinity: business data, specs, website and automations",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "ghl:check": "node scripts/ghl/check.mjs",
+    "ghl:bootstrap": "node scripts/ghl/bootstrap.mjs",
+    "check:secrets": "node scripts/check-secrets.mjs"
+  }
+}

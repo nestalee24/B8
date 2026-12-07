@@ -1,0 +1,8 @@
+{
+  "tags": [
+    "src:warm", "src:linkedin", "src:cold-email", "src:scorecard", "src:referral", "src:partner", "src:content", "src:whatsapp",
+    "seg:regional-office", "seg:african-enterprise", "seg:global", "seg:mid-sized",
+    "fn:sales", "fn:support", "fn:finance", "fn:hr", "fn:reporting", "fn:logistics",
+    "founding-offer-sent", "founding-client", "scorecard-complete", "no-show", "dnc"
+  ]
+}

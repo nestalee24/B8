@@ -1,0 +1,24 @@
+{
+  "title": "The Bottleneck Scorecard",
+  "intro": "10 questions. 3 minutes. Find the one process costing your team the most.",
+  "scale": "Each answer scores 0 (no problem) to 3 (severe). Max 30. Higher = bigger bottleneck.",
+  "questions": [
+    { "id": "q1", "function": "Sales & RevOps", "text": "How fast does a new inbound lead get a real reply?", "options": [["Under 5 minutes", 0], ["Within the hour", 1], ["Same day", 2], ["Next day or later", 3]] },
+    { "id": "q2", "function": "Sales & RevOps", "text": "How much of your team's week goes into updating the CRM by hand?", "options": [["Almost none", 0], ["1–2 hours each", 1], ["Half a day each", 2], ["More than that / nobody does it", 3]] },
+    { "id": "q3", "function": "Support", "text": "How many support tickets are repeat questions you've answered before?", "options": [["Under 10%", 0], ["10–30%", 1], ["30–60%", 2], ["Over 60%", 3]] },
+    { "id": "q4", "function": "Support", "text": "What's your typical first-response time to customers?", "options": [["Minutes", 0], ["A few hours", 1], ["Same day", 2], ["Over a day", 3]] },
+    { "id": "q5", "function": "Finance ops", "text": "How are supplier invoices and forms entered into your systems?", "options": [["Automatically", 0], ["Mostly automatic, some typing", 1], ["Mostly typed by hand", 2], ["All by hand", 3]] },
+    { "id": "q6", "function": "Finance ops", "text": "How much time goes into chasing payments and reconciling?", "options": [["Barely any", 0], ["A few hours a week", 1], ["A day a week", 2], ["Someone's full-time job", 3]] },
+    { "id": "q7", "function": "Reporting", "text": "How is your weekly management report built?", "options": [["It updates itself", 0], ["Mostly automated, light editing", 1], ["Copied from several systems", 2], ["Rebuilt from scratch every week", 3]] },
+    { "id": "q8", "function": "HR & onboarding", "text": "How many manual steps does onboarding a new hire take?", "options": [["Under 5", 0], ["5–10", 1], ["10–20", 2], ["We've lost count", 3]] },
+    { "id": "q9", "function": "Field & logistics", "text": "How are dispatch, proof of delivery and payment matching handled?", "options": [["Not relevant / automated", 0], ["Partly automated", 1], ["WhatsApp groups and spreadsheets", 2], ["Paper and phone calls", 3]] },
+    { "id": "q10", "function": "All", "text": "If you freed up your team's most repetitive 10 hours a week, how soon would it matter?", "options": [["It wouldn't, really", 0], ["Nice to have this year", 1], ["This quarter", 2], ["We needed it last month", 3]] }
+  ],
+  "bands": [
+    { "min": 0, "max": 8, "label": "Running lean", "message": "No obvious bottleneck. Worth a check as you scale." },
+    { "min": 9, "max": 17, "label": "Friction", "message": "One or two processes are quietly costing hours every week." },
+    { "min": 18, "max": 30, "label": "Bottleneck", "message": "There's a clear bottleneck worth killing this quarter." }
+  ],
+  "topBottleneckRule": "Function with the highest summed score; ties broken by q10 weight.",
+  "cta": "Book a 20-minute bottleneck call"
+}

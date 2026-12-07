@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Private business data (contacts, prospects, client material) — never commit
+data/private/*
+!data/private/.gitkeep
+data/ghl/ids.local.json
+*.local.json
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Node / Next
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+.turbo/
+coverage/
+
+# n8n exports with credentials
+automations/n8n/*.credentials.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

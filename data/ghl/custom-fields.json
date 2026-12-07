@@ -1,0 +1,17 @@
+{
+  "_note": "Contact custom fields created by `npm run ghl:bootstrap`. dataType values follow the GHL v2 custom field API.",
+  "fields": [
+    { "key": "b8_segment", "name": "B8 Segment", "dataType": "SINGLE_OPTIONS", "options": ["Regional office", "African enterprise", "Global enterprise", "Mid-sized"] },
+    { "key": "b8_function", "name": "B8 Function", "dataType": "SINGLE_OPTIONS", "options": ["Sales & RevOps", "Support", "Finance ops", "HR & onboarding", "Reporting", "Field & logistics"] },
+    { "key": "b8_bottleneck_hypothesis", "name": "Bottleneck Hypothesis", "dataType": "LARGE_TEXT" },
+    { "key": "b8_scorecard_score", "name": "Scorecard Score", "dataType": "NUMERICAL" },
+    { "key": "b8_top_bottleneck", "name": "Top Bottleneck", "dataType": "TEXT" },
+    { "key": "b8_hours_lost_month", "name": "Hours Lost / Month", "dataType": "NUMERICAL" },
+    { "key": "b8_loaded_hourly_cost", "name": "Loaded Hourly Cost (USD)", "dataType": "MONETORY" },
+    { "key": "b8_success_metric", "name": "Agreed Success Metric", "dataType": "TEXT" },
+    { "key": "b8_founding_client", "name": "Founding Client", "dataType": "CHECKBOX", "options": ["Yes"] },
+    { "key": "b8_source_channel", "name": "Source Channel", "dataType": "SINGLE_OPTIONS", "options": ["Warm network", "LinkedIn", "Cold email", "Scorecard", "Referral partner", "Content", "WhatsApp"] },
+    { "key": "b8_dossier_url", "name": "Dossier URL", "dataType": "TEXT" },
+    { "key": "b8_consent_basis", "name": "Consent Basis", "dataType": "SINGLE_OPTIONS", "options": ["Opt-in (site form)", "Legitimate interest (B2B)", "Existing relationship"] }
+  ]
+}
