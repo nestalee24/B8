@@ -8,10 +8,10 @@ import { prefersReducedMotion } from "./load-script";
 const B8Launch = dynamic(() => import("@/vendor/metalforge/b8-launch.jsx"), { ssr: false });
 
 const words = {
-  kicker: "KICKOFF TO LIVE · 15 WORKING DAYS",
+  kicker: "LIVE IN 15 WORKING DAYS",
   title: ["Three weeks", "to liftoff."],
-  text: "Book 20 minutes. We'll find your bottleneck together, and tell you on the call whether it's worth killing.",
-  primary: { label: "Book a 20-minute call", href: "/book" },
+  text: "20 minutes. Bring one process.",
+  primary: { label: "Book a call", href: "/book" },
   secondary: { label: "Take the Scorecard", href: "/scorecard" },
   waiting: "Ready on the pad",
   hint: "click to launch",
@@ -23,12 +23,12 @@ const look = {
   pageDark: "#0B0B0C",
   inkDark: "#F5F2EA",
   mutedDark: "#8A8A90",
-  lineDark: "#2A2A2E",
+  lineDark: "#3A342A",
   buttonDark: "#C2A24B",
   buttonInkDark: "#14110A",
   accentDark: "#C2A24B",
-  blueDark: "#4A4A50",
-  fieldDark: "#18181B",
+  blueDark: "#5A4E38",
+  fieldDark: "#1C1813",
   flameDark: "#E8512F",
   cell: 7,
   wait: 7,
@@ -47,7 +47,7 @@ export function Launch() {
   }, []);
 
   return (
-    <div ref={host} className="relative h-[640px] overflow-hidden border-y hairline">
+    <div ref={host} className="relative h-[640px] overflow-hidden">
       {show ? (
         <B8Launch words={words} height={640} auto={!prefersReducedMotion()} {...look} />
       ) : (
@@ -61,7 +61,7 @@ export function Launch() {
           <p className="lede mt-5 max-w-md">{words.text}</p>
           <div className="mt-7 flex gap-3">
             <Link href="/book" className="btn btn-brass">
-              Book a 20-minute call
+              Book a call
             </Link>
           </div>
         </div>

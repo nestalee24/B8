@@ -89,8 +89,7 @@ export function ScorecardWizard({ bookingHref }: { bookingHref: string }) {
           <h2 ref={heading} tabIndex={-1} style={{ outline: "none" }} className="text-[clamp(30px,3.6vw,44px)] font-semibold leading-[1.05] tracking-[-0.035em] outline-none">
             Where should we send your result?
           </h2>
-          <p className="lede mt-4">You'll see it on the next screen too. No call is booked unless you book one.</p>
-          <div className="mt-9 grid gap-4 sm:grid-cols-2">
+                    <div className="mt-9 grid gap-4 sm:grid-cols-2">
             <Field name="firstName" label="First name" autoComplete="given-name" />
             <Field name="company" label="Company" autoComplete="organization" />
             <div className="sm:col-span-2">
@@ -151,7 +150,7 @@ function QuestionView({
               aria-pressed={on}
               className={
                 "group flex items-center justify-between rounded-xl border px-5 py-4 text-left text-[17px] transition-colors " +
-                (on ? "border-brass bg-brass/10 text-bone" : "border-line-2 text-bone-2 hover:border-bone-2 hover:text-bone")
+                (on ? "border-brass bg-brass/10 text-bone" : "border-line-2 bg-white/[0.03] text-bone-2 hover:border-bone-2 hover:text-bone")
               }
             >
               <span>{label}</span>
@@ -189,7 +188,7 @@ function ResultView({
       </div>
       <p className="lede mt-4">{r.band.message}</p>
 
-      <div className="mt-12 rounded-2xl border hairline bg-panel p-6 md:p-8">
+      <div className="mt-12 glass rounded-2xl p-6 md:p-8">
         <p className="kicker">Your likely bottleneck</p>
         <p className="mt-3 text-[30px] font-semibold tracking-[-0.03em]">{r.topFunction}</p>
         <div className="mt-6 space-y-3">
@@ -211,7 +210,7 @@ function ResultView({
       </div>
 
       <div className="mt-10">
-        <p className="kicker">Three things you can do this week, without us</p>
+        <p className="kicker">Do this week</p>
         <ol className="mt-5 space-y-4">
           {r.quickWins.map((w, i) => (
             <li key={w} className="flex gap-4 text-[16px] leading-relaxed text-bone-2">
@@ -223,10 +222,7 @@ function ResultView({
       </div>
 
       <div className="mt-12 flex flex-col gap-4 border-t hairline pt-10 sm:flex-row sm:items-center sm:justify-between">
-        <p className="max-w-md text-[16px] text-bone-2">
-          Want the hours and dollar figure for your {r.topFunction.toLowerCase()} bottleneck? 20 minutes, no deck.
-        </p>
-        <Link href={bookingHref} className="btn btn-brass shrink-0">
+                <Link href={bookingHref} className="btn btn-brass shrink-0">
           {scorecard.cta} <span aria-hidden>→</span>
         </Link>
       </div>
@@ -243,7 +239,7 @@ function Field({ label, ...props }: { label: string } & React.InputHTMLAttribute
       </span>
       <input
         {...props}
-        className="mt-2 w-full rounded-lg border border-line-2 bg-panel px-4 py-3 text-[16px] text-bone outline-none transition-colors placeholder:text-slate focus:border-brass"
+        className="mt-2 w-full rounded-lg border border-line-2 bg-white/[0.04] px-4 py-3 text-[16px] text-bone outline-none transition-colors placeholder:text-slate focus:border-brass"
       />
     </label>
   );

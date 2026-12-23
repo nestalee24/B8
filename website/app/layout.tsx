@@ -25,6 +25,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en-US" className={`${GeistSans.variable} ${GeistMono.variable}`}>
       <body className="flex min-h-svh flex-col">
+        <div className="aura" aria-hidden>
+          <i className="a1" />
+          <i className="a2" />
+          <i className="a3" />
+          <i className="a4" />
+        </div>
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-md focus:bg-bone focus:px-4 focus:py-2 focus:text-obsidian"

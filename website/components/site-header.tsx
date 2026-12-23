@@ -9,7 +9,7 @@ const links = [
 
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-50 border-b hairline bg-obsidian/80 backdrop-blur-md supports-[backdrop-filter]:bg-obsidian/60">
+    <header className="sticky top-0 z-50 border-b border-white/[0.06] bg-obsidian/30 backdrop-blur-xl">
       <div className="wrap flex h-16 items-center justify-between gap-6">
         <Link href="/" className="text-[22px] text-bone" aria-label="B8 home">
           <Wordmark />

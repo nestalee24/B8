@@ -25,8 +25,8 @@ export function CaseFolders({ folders }: { folders: Folder[] }) {
           appearance: "dark",
           folders: String(folders.length),
           "count-text": "{nn} pages",
-          "ground-dark": "#121214",
-          "show-ground": "true",
+          "ground-dark": "transparent",
+          "show-ground": "false",
           "folder-w": el.clientWidth < 760 ? "150" : "220",
           "folder-h": el.clientWidth < 760 ? "110" : "160",
           gap: el.clientWidth < 760 ? "12" : "64",
@@ -63,7 +63,7 @@ export function CaseFolders({ folders }: { folders: Folder[] }) {
   }, [folders]);
 
   return (
-    <div className="relative h-[320px] overflow-hidden rounded-2xl border hairline bg-panel md:h-[560px]">
+    <div className="relative h-[320px] overflow-hidden glass rounded-2xl md:h-[560px]">
       <div ref={host} className={"absolute inset-0 " + (live ? "" : "pointer-events-none opacity-0")} />
       {!live && (
         <div className="absolute inset-0 grid grid-cols-3 gap-4 p-6 md:gap-8 md:p-12">

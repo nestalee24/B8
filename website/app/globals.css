@@ -39,7 +39,7 @@ html {
 }
 
 body {
-  background: var(--obsidian);
+  background: transparent;
   color: var(--bone);
   font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   font-feature-settings: "ss01", "cv11";
@@ -210,3 +210,27 @@ details[open] .faq-plus {
 .legal li::before { content: ""; position: absolute; left: 0; top: .8em; width: .6rem; height: 1px; background: var(--slate); }
 .legal b { color: var(--bone); font-weight: 500; }
 .legal a { color: var(--bone); text-decoration: underline; text-underline-offset: 4px; }
+
+/* Aura: the full-page gradient. Fixed behind everything; blobs drift slowly. */
+.aura { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none;
+  background:
+    radial-gradient(120% 80% at 50% 0%, #1d1509 0%, transparent 60%),
+    linear-gradient(180deg, #0f0c09 0%, #0b0b0c 45%, #100a0a 100%); }
+.aura i { position: absolute; display: block; border-radius: 50%; filter: blur(90px); opacity: .9; will-change: transform; }
+.aura .a1 { width: 62vmax; height: 62vmax; left: 42%; top: -22vmax; background: radial-gradient(closest-side, rgba(216,187,106,.55), rgba(194,162,75,.18) 55%, transparent); animation: drift1 26s ease-in-out infinite alternate; }
+.aura .a2 { width: 54vmax; height: 54vmax; left: -18vmax; top: 18%; background: radial-gradient(closest-side, rgba(232,81,47,.42), rgba(160,50,30,.14) 55%, transparent); animation: drift2 32s ease-in-out infinite alternate; }
+.aura .a3 { width: 58vmax; height: 58vmax; right: -24vmax; bottom: -26vmax; background: radial-gradient(closest-side, rgba(120,70,150,.30), rgba(60,30,80,.10) 55%, transparent); animation: drift3 38s ease-in-out infinite alternate; }
+.aura .a4 { width: 40vmax; height: 40vmax; left: 30%; bottom: -14vmax; background: radial-gradient(closest-side, rgba(194,162,75,.28), transparent 70%); animation: drift1 44s ease-in-out infinite alternate-reverse; }
+.aura::after { content: ""; position: absolute; inset: 0; opacity: .07; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+@keyframes drift1 { to { transform: translate3d(-12vmax, 8vmax, 0) scale(1.12); } }
+@keyframes drift2 { to { transform: translate3d(14vmax, -6vmax, 0) scale(.9); } }
+@keyframes drift3 { to { transform: translate3d(-10vmax, -12vmax, 0) scale(1.15); } }
+@media (prefers-reduced-motion: reduce) { .aura i { animation: none; } }
+
+/* Frosted card on the gradient */
+.glass { background: rgba(14, 13, 12, .42); border: 1px solid rgba(245, 242, 234, .12); backdrop-filter: blur(18px) saturate(1.2); -webkit-backdrop-filter: blur(18px) saturate(1.2); }
+
+/* Let the gradient show through the pixel-rocket scene */
+.pxs-liftoff { background: transparent !important; }
+.pxs-liftoff .pxs-ghost, .pxs-liftoff .pxs-chip { background: rgba(14, 13, 12, .45) !important; backdrop-filter: blur(12px); }

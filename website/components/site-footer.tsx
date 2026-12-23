@@ -2,69 +2,38 @@ import Link from "next/link";
 import { Wordmark } from "./brand";
 import { site } from "@/lib/site";
 
+const links = [
+  { href: "/scorecard", label: "Scorecard" },
+  { href: "/book", label: "Book a call" },
+  { href: "/receptionist", label: "AI Receptionist" },
+  { href: "/privacy", label: "Privacy" },
+  { href: "/terms", label: "Terms" },
+];
+
 export function SiteFooter() {
   return (
-    <footer className="border-t hairline">
-      <div className="wrap grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
-        <div>
-          <Link href="/" className="text-[28px] text-bone">
-            <Wordmark />
-          </Link>
-          <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-slate">
-            Find the bottleneck. Kill it. AI automation for operations and sales teams in the US. The team works from
-            Nairobi on US Eastern hours.
-          </p>
-        </div>
-        <FooterCol
-          title="Work with us"
-          links={[
-            { href: "/scorecard", label: "Bottleneck Scorecard" },
-            { href: "/book", label: "Book a 20-minute call" },
-            { href: "/#pricing", label: "Pricing" },
-          ]}
-        />
-        <FooterCol
-          title="Small business"
-          links={[
-            { href: "/receptionist", label: "AI Receptionist" },
-            { href: "/receptionist#pricing", label: "Receptionist pricing" },
-          ]}
-        />
-        <FooterCol
-          title="Company"
-          links={[
-            { href: `mailto:${site.contactEmail}`, label: site.contactEmail },
-            { href: "/privacy", label: "Privacy" },
-            { href: "/terms", label: "Terms" },
-          ]}
-        />
-      </div>
-      <div className="wrap flex flex-col gap-2 border-t hairline py-6 text-[12px] text-slate sm:flex-row sm:items-center sm:justify-between">
-        <span className="mono">© 2026 B8 — Building Infinity</span>
-        <span className="mono">
-          Visual effects{" "}
-          <a href="https://metalforge.xyz" className="underline decoration-line-2 underline-offset-4 hover:text-bone-2">
-            made with MetalForge
-          </a>
-        </span>
-      </div>
-    </footer>
-  );
-}
-
-function FooterCol({ title, links }: { title: string; links: { href: string; label: string }[] }) {
-  return (
-    <div>
-      <p className="kicker">{title}</p>
-      <ul className="mt-4 space-y-2.5 text-[14px]">
-        {links.map((l) => (
-          <li key={l.href}>
-            <Link href={l.href} className="text-bone-2 transition-colors hover:text-bone">
+    <footer className="border-t border-white/[0.06]">
+      <div className="wrap flex flex-col gap-6 py-10 md:flex-row md:items-center md:justify-between">
+        <Link href="/" className="text-[24px] text-bone" aria-label="B8 home">
+          <Wordmark />
+        </Link>
+        <nav className="flex flex-wrap gap-x-6 gap-y-2 text-[14px] text-bone-2">
+          {links.map((l) => (
+            <Link key={l.href} href={l.href} className="hover:text-bone">
               {l.label}
             </Link>
-          </li>
-        ))}
-      </ul>
-    </div>
+          ))}
+          <a href={`mailto:${site.contactEmail}`} className="hover:text-bone">
+            {site.contactEmail}
+          </a>
+        </nav>
+      </div>
+      <div className="wrap mono flex flex-col gap-2 pb-8 text-[11.5px] text-slate sm:flex-row sm:justify-between">
+        <span>© 2026 B8 · Nairobi, working US Eastern hours</span>
+        <a href="https://metalforge.xyz" className="hover:text-bone-2">
+          Effects made with MetalForge
+        </a>
+      </div>
+    </footer>
   );
 }
