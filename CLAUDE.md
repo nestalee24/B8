@@ -18,6 +18,7 @@ AI automation agency. We find the single bottleneck choking an enterprise team's
 | `docs/08-us-entity.md` | Wyoming LLC, EIN, bank, Stripe, compliance dates |
 | `docs/09-funnel-and-closing.md` | Lead funnel, closing stages, GHL feature plan, cold calling |
 | `docs/10-ai-receptionist.md` | AI Receptionist package: offer, demo line, delivery |
+| `docs/11-lead-engine.md` | Lead engine: scout → enrich → draft → reach, costs, next steps |
 | `docs/decisions.md` | Log every non-trivial decision here |
 
 ## Repo map

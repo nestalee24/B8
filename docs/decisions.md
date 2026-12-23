@@ -25,6 +25,7 @@ Format: date · decision · why · owner. Newest at top.
 | 18 | Trademark check on "B8" (USPTO, classes 35/42) before spending on brand | |
 
 ## Made
+- 2026-12-23 · Lead engine v1 = two engines (AI Receptionist from Google Maps; enterprise Audit from job-post signals) run on demand from Claude Code via Composio, then n8n. Receptionist first. (`docs/11-lead-engine.md`) · Cheapest data, shortest path to cash.
 - 2026-12-07 · **US is the primary market.** Business timezone America/New_York, US spelling, calendar hours in ET, founder works US hours from Nairobi. · Founder decision.
 - 2026-12-07 · **Wyoming LLC deferred** until after the first client. A2P SMS and Stripe wait for it; voice works now. · Founder decision.
 - 2026-12-07 · **Two US numbers:** #1 main + cold calling (by hand); #2 AI Receptionist demo line (Voice AI). · Founder decision.
