@@ -34,6 +34,10 @@
     "founding-offer-sent",
     "founding-client",
     "scorecard-complete",
+    "scorecard:running-lean",
+    "scorecard:friction",
+    "scorecard:bottleneck",
+    "optin:newsletter",
     "no-show",
     "dnc"
   ]
