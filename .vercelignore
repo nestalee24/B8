@@ -1,0 +1,11 @@
+# Vercel CLI uploads: only the site and the shared config it reads.
+/*
+!/website
+!/data
+/data/*
+!/data/templates
+/website/node_modules
+/website/.next
+/website/out
+.env
+.env.*
